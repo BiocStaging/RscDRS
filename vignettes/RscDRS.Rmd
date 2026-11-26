@@ -1,19 +1,20 @@
 ---
 title: "RscDRS: disease relevance of individual cells"
 author:
-  - name: "Sina Ravanbakhsh"
-    affiliation: "European Institute of Oncology (IEO), Milan, Italy"
-    # email: "your.email@ieo.it"
+    - name: "Sina Ravanbakhsh"
+      affiliation: "European Institute of Oncology (IEO), Milan, Italy"
+      email: "rav.sina@gmail.com"
 date: "`r BiocStyle::doc_date()`"
 package: "`r BiocStyle::pkg_ver('RscDRS')`"
 abstract: >
-  RscDRS is a native R implementation of scDRS (single-cell
-  disease-relevance score; Zhang, Hou et al., Nature Genetics 2022) for
-  SingleCellExperiment objects. It scores every cell of a single-cell
-  RNA-seq data set for excess expression of a GWAS-derived disease gene set
-  against matched control gene sets, gives cell-level p-values, and tests
-  cell groups, cell-level variables and genes for association with the
-  disease. Each function is tested against the original Python package.
+    RscDRS is a native R implementation of scDRS (single-cell
+    disease-relevance score; Zhang, Hou et al., Nature Genetics 2022) for
+    SingleCellExperiment objects. It scores every cell of a single-cell
+    RNA-seq data set for excess expression of a GWAS-derived disease gene
+    set against matched control gene sets, gives cell-level p-values, and
+    tests cell groups, cell-level variables and genes for association with
+    the disease. Each function is tested against the original Python
+    package.
 output:
     BiocStyle::html_document:
         toc: true
